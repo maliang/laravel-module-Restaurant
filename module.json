@@ -1,0 +1,25 @@
+{
+    "name": "Restaurant",
+    "alias": "restaurant",
+    "description": "餐饮外卖模块",
+    "keywords": ["restaurant", "food", "delivery", "takeaway"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "Commerce", "Payment", "Review"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Restaurant\\Providers\\RestaurantServiceProvider",
+        "Modules\\Restaurant\\Providers\\RouteServiceProvider"
+    ],
+    "aliases": {},
+    "files": []
+}

@@ -1,0 +1,19 @@
+{
+    "name": "modules/restaurant",
+    "description": "餐饮外卖模块",
+    "type": "laravel-module",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Modules\\Restaurant\\": "app/",
+            "Modules\\Restaurant\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Modules\\Restaurant\\Providers\\RestaurantServiceProvider"
+            ]
+        }
+    }
+}
